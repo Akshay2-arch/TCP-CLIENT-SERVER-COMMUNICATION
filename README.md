@@ -32,4 +32,4 @@ Socket Programming
 
 TCP/IP
 
-Linux / Windows
+Windows
